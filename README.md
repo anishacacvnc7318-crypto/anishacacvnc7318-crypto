@@ -1,16 +1,28 @@
-## Hi there 👋
+Hi there 👋
 
-<!--
-**anishacacvnc7318-crypto/anishacacvnc7318-crypto** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm Anisha, a Computer Science student passionate about technology and learning new skills.
 
-Here are some ideas to get you started:
+About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎓 Computer Science student
+- 🌱 Currently learning C programming and exploring AI tools
+- 🤖 Completed a robotics internship
+- 💻 Interested in software development and emerging technologies
+- 📚 Always eager to learn something new
+
+Skills
+
+- C Programming
+- Basic Problem Solving
+- Microsoft Word, PowerPoint, and Excel
+- Teamwork and Communication
+
+Goals
+
+- Build useful coding projects
+- Improve my programming skills
+- Learn more about AI and software development
+
+Fun Fact
+
+- ⚡ I enjoy learning through practical projects and hands-on experience.
